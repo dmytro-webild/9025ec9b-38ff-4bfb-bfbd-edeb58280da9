@@ -67,11 +67,11 @@ export default function LandingPage() {
       description="Fresh-baked every morning, crafted with care, delivered with love. From our oven to your table in minutes."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg?_wi=1",
           imageAlt: "fresh artisanal bread bakery interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg?_wi=1",
           imageAlt: "baker hands kneading dough",
         },
         {
@@ -264,14 +264,14 @@ export default function LandingPage() {
           title: "Custom Designs",
           description: "Tailor-made cakes for your special moments.",
           buttonIcon: "Palette",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg?_wi=2",
           imageAlt: "wheat grain bakery icon",
         },
         {
           title: "Local Ingredients",
           description: "Sourced locally to support our farmers.",
           buttonIcon: "MapPin",
-          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg?_wi=2",
           imageAlt: "wheat grain bakery icon",
         },
         {
