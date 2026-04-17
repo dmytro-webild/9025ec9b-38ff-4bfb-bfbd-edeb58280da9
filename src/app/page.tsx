@@ -56,9 +56,9 @@ export default function LandingPage() {
       description="Fresh-baked every morning, crafted with care, delivered with love. From our oven to your table in minutes."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg",          imageAlt: "fresh artisanal bread bakery interior"},
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg?_wi=1",          imageAlt: "fresh artisanal bread bakery interior"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg",          imageAlt: "baker hands kneading dough"},
+          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg?_wi=1",          imageAlt: "baker hands kneading dough"},
         {
           imageSrc: "http://img.b2bpic.net/free-photo/bakery-atmospheric-photo_1321-4640.jpg",          imageAlt: "fresh artisanal bread bakery interior"},
         {
@@ -168,10 +168,10 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-vector/flat-organic-food-labels_23-2148117727.jpg",          imageAlt: "wheat grain bakery icon"},
         {
           title: "Custom Designs",          description: "Tailor-made cakes for your special moments.",          buttonIcon: Palette,
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg",          imageAlt: "wheat grain bakery icon"},
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-desserts-tray-with-milk-tea_23-2148696267.jpg?_wi=2",          imageAlt: "wheat grain bakery icon"},
         {
           title: "Local Ingredients",          description: "Sourced locally to support our farmers.",          buttonIcon: MapPin,
-          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg",          imageAlt: "wheat grain bakery icon"},
+          imageSrc: "http://img.b2bpic.net/free-photo/crop-person-kneading-dough_23-2147749558.jpg?_wi=2",          imageAlt: "wheat grain bakery icon"},
         {
           title: "Quick WhatsApp Ordering",          description: "Order via chat and pick up hassle-free.",          buttonIcon: MessageCircle,
           imageSrc: "http://img.b2bpic.net/free-photo/top-view-table-full-food_23-2149209211.jpg",          imageAlt: "wheat grain bakery icon"},
